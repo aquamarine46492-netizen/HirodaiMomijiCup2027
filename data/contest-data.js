@@ -170,7 +170,7 @@ window.CONTEST_DATA = {
           {
             rankLabel: "3rd Place",
             rankTier: "crimson",
-            name: "Haruka Kokoi",
+            name: "Haruka Kakoi",
             university: "Tsuda University"
           }
         ],
