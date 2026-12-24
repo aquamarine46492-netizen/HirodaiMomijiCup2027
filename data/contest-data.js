@@ -63,7 +63,7 @@ window.CONTEST_DATA = {
       { time: "13:00 ～ 14:40", label: "1ST SESSION (1ST ～ 6TH)" },
       { time: "14:40 ～ 15:00", label: "INTERMISSION" },
       { time: "15:00 ～ 16:40", label: "2ND SESSION (7TH ～ 12TH)" },
-      { time: "16:40 ～ 17:10", label: "JUDGING TIME" },
+      { time: "16:40 ～ 17:10", label: "JUDGING TIME & MINI SPEECH SESSION" },
       { time: "17:10 ～ 17:40", label: "CLOSING CEREMONY" },
       { time: "18:30", label: "ALL OVER" },
     ],
@@ -74,20 +74,22 @@ window.CONTEST_DATA = {
   // --------------------------------------------------------------------------
   management: {
     subtitle: "チーフからの挨拶",
-    isTentative: true,
+    isTentative: false,
     // 空配列にするとプレースホルダーカードが2枠表示されます
     placeholderCount: 2,
     messages: [
-      // 決定したら以下のような形式で追加してください
-      // {
-      //   name: "Taro Hirodai",
-      //   role: "Chief, Hiroshima University E.S.S.",
-      //   photoUrl: "assets/chief.jpg",
-      //   paragraphs: [
-      //     "Welcome to the 3rd Momiji Cup...",
-      //     "We are deeply grateful to all speakers, judges, and sponsors..."
-      //   ]
-      // }
+      {
+        name: "Ari Namura",
+        role: "Hiroshima University",
+        paragraphs: [
+          "Thank you very much for joining us at the Momiji Cup today.",
+          "Two years ago, this contest was held for the first time. I still remember how excited I was as a speaker and how the other speakers broadened my world. The stage truly shone. I am deeply grateful to everyone who has built and shaped this high-quality speech competition here in Hiroshima. We have worked hard to share that same inspiration with more people.",
+          "What I find amazing about speech is the effort and passion you put into refining your ideas, helping each other, and finding the right words to share your thoughts and connect with others. I believe the journey you have taken to get here is already something of great value.",
+          "This year, we have introduced some new elements. Things may feel a little different, but what we value at its heart remains the same. I hope you will enjoy watching our competition grow year by year.",
+          "My heartfelt thanks go to our judges, sponsors, speakers, audience members, and everyone who has made this event possible.",
+          "Share, listen, and reflect. We are delighted to offer you a space to do just that. I hope that today, the Momiji Cup will broaden your world, just as it has broadened mine over the past two years."
+        ],
+      },
     ],
   },
 
@@ -99,18 +101,18 @@ window.CONTEST_DATA = {
     noticeText: "出演者は現在選考・調整中です。決定次第こちらに公開いたします。",
     placeholderCount: 12,
     items: [
-      { honorific: "Ms.", name: "Tomoka Yamada", university: "Hiroshima Institute of Technology", speechTitle: "A Condorless Outlook on Being Human", order: 1 },
-      { honorific: "Mr.", name: "Sunil Mahata", university: "Hiroshima University", speechTitle: "Hate Comes Smiling", order: 2 },
-      { honorific: "Mr.", name: "Taketo Yoshikawa", university: "Ryukoku University", speechTitle: "Does Sexual Harassment Need a Gender?", order: 3 },
-      { honorific: "Mr.", name: "Yoshihiko Ibaraki", university: "Hiroshima University", speechTitle: "Don't Be Mean to Your Meaning", order: 4 },
+      { honorific: "Ms.", name: "Tomoka Yamada", university: "Hiroshima Institute of Technology", speechTitle: "Concierge's Outlook on Being Human", order: 1 },
+      { honorific: "Mr.", name: "Shotaro Noda", university: "Hiroshima University", speechTitle: "Hate Comes Smiling", order: 2 },
+      { honorific: "Mx.", name: "Taketo Yoshikawa", university: "Ryukoku University", speechTitle: "Does Sexual Harassment Need a Gender?", order: 3 },
+      { honorific: "Mr.", name: "Yoshitaka Ibaraki", university: "Hiroshima University", speechTitle: "Don't Be Mean to Your Meaning", order: 4 },
       { honorific: "Ms.", name: "Fuka Uemura", university: "Doshisha University", speechTitle: "Time Written on Paper", order: 5 },
-      { honorific: "Ms.", name: "Win Pa Pa Phyo", university: "Okayama University", speechTitle: "How Tight is Your String?", order: 6 },
-      { honorific: "Ms.", name: "Kana Ogura", university: "Doshisha University", speechTitle: "From Distinct to Dialogue", order: 7 },
+      { honorific: "Ms.", name: "Win Pa Pa Phyo", university: "Okayama University", speechTitle: "How Tight is Your String", order: 6 },
+      { honorific: "Ms.", name: "Kanna Ogura", university: "Dokkyo University", speechTitle: "From Distance to Dialogue", order: 7 },
       { honorific: "Mr.", name: "Hayato Yamaguchi", university: "Takasaki City University of Economics", speechTitle: "So What?", order: 8 },
       { honorific: "Mr.", name: "Yoya Nishino", university: "Waseda University", speechTitle: "We Are Not Alone", order: 9 },
       { honorific: "Mr.", name: "Kazuki Konishi", university: "Kansai University", speechTitle: "I'm Fat!", order: 10 },
-      { honorific: "Ms.", name: "Soraito Takahashi", university: "Mukogawa Women's University", speechTitle: "Living Beyond Pixels", order: 11 },
-      { honorific: "Mr.", name: "Konami Takahashi", university: "Sophia University", speechTitle: "Beyond the Ordinary", order: 12 }
+      { honorific: "Ms.", name: "Sorairo Takahashi", university: "Mukogawa Women's University", speechTitle: "Living Beyond Pixels", order: 11 },
+      { honorific: "Ms.", name: "Konomi Takahashi", university: "Sophia University", speechTitle: "Beyond the Ordinary", order: 12 }
     ],
   },
 

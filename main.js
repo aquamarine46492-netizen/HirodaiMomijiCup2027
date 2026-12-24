@@ -195,34 +195,44 @@
     if (messages.length > 0) {
       listEl.innerHTML = messages
         .map(function (item) {
-          var media = item.photoUrl
-            ? '<img class="greeting-photo-img" src="' +
+          var photoCard = item.photoUrl
+            ? '<div class="greeting-photo-card">' +
+              '<img class="greeting-photo-img" src="' +
               escapeHtml(item.photoUrl) +
               '" alt="' +
               escapeHtml(item.name) +
-              '" />'
-            : '<div class="greeting-photo-placeholder">PHOTO<br />準備中</div>';
+              '" />' +
+              '<div class="greeting-caption">' +
+              "<strong>" +
+              escapeHtml(item.name) +
+              "</strong>" +
+              "<span>" +
+              escapeHtml(item.role) +
+              "</span>" +
+              "</div>" +
+              "</div>"
+            : "";
           var paragraphs = (item.paragraphs || [])
             .map(function (p) {
               return "<p>" + escapeHtml(p) + "</p>";
             })
             .join("");
+          var signature = item.photoUrl
+            ? ""
+            : '<p class="greeting-signature"><strong>' +
+              escapeHtml(item.name) +
+              "</strong><br />" +
+              escapeHtml(item.role) +
+              "</p>";
 
           return (
-            '<article class="greeting-row">' +
-            '<div class="greeting-photo-card">' +
-            media +
-            '<div class="greeting-caption">' +
-            "<strong>" +
-            escapeHtml(item.name) +
-            "</strong>" +
-            "<span>" +
-            escapeHtml(item.role) +
-            "</span>" +
-            "</div>" +
-            "</div>" +
+            '<article class="greeting-row' +
+            (item.photoUrl ? "" : " greeting-row--text-only") +
+            '">' +
+            photoCard +
             '<div class="greeting-body">' +
             paragraphs +
+            signature +
             "</div>" +
             "</article>"
           );
